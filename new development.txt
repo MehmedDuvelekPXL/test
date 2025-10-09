@@ -5,8 +5,14 @@ nieuwe
 test, maar ik ben nu bezig met iets anders.
 
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 33711e787aef51045f0cc7904039b65db60b3b9d
 test
 
 
 
 lokale ok :-)
+ok remote
+beie ok
